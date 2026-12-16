@@ -1,0 +1,5 @@
+*.pdf binary
+*.xlsx binary
+*.ino text eol=lf
+*.scad text eol=lf
+*.sh text eol=lf
